@@ -14,6 +14,7 @@
       "expires_at": "2026-12-11T15:00:00+10:00",
       "targets": {
         "branch": ["main"]
+      }
      },
      {
       "id": "em-test-alert-002",
