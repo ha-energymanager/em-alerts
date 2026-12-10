@@ -11,7 +11,7 @@
       "action_url": "https://github.com/ha-energymanager/ha-energymanager/discussions",
       "published_at": "2026-12-10T10:00:00+10:00",
       "updated_at": "2026-12-10T10:00:00+10:00",
-      "expires_at": "2026-12-10T03:45:00+10:00",
+      "expires_at": "2026-12-10T15:00:00+10:00",
       "targets": {
         "branch": ["main"]
       }
