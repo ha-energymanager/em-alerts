@@ -3,15 +3,15 @@
   "alerts": [
     {
       "id": "em-test-alert-001",
-      "active": false,
-      "severity": "info",
+      "active": true,
+      "severity": "critical",
       "title": "Emergency Alert System Test",
       "message": "This is a test of the new Energy Manager v2.2 Emergency Alert System.",
       "action_label": "Energy Manager Discussions",
       "action_url": "https://github.com/ha-energymanager/ha-energymanager/discussions",
       "published_at": "2026-12-10T10:00:00+10:00",
       "updated_at": "2026-12-10T10:00:00+10:00",
-      "expires_at": null,
+      "expires_at": "2026-12-10T03:45:00+10:00",
       "targets": {
         "branch": ["main"]
       }
