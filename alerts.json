@@ -13,7 +13,7 @@
       "updated_at": "2026-12-10T10:00:00+10:00",
       "expires_at": null,
       "targets": {
-        "branch": ["development"]
+        "branch": ["main"]
       }
     }
   ]
