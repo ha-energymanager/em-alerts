@@ -3,7 +3,7 @@
   "alerts": [
     {
       "id": "em-test-alert-001",
-      "active": true,
+      "active": false,
       "severity": "warning",
       "title": "Emergency Alert System Test",
       "message": "This is a test of the new Energy Manager v2.2 Emergency Alert System.",
