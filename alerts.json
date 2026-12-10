@@ -4,7 +4,7 @@
     {
       "id": "em-test-alert-001",
       "active": true,
-      "severity": "critical",
+      "severity": "info",
       "title": "Emergency Alert System Test",
       "message": "This is a test of the new Energy Manager v2.2 Emergency Alert System.",
       "action_label": "Energy Manager Discussions",
