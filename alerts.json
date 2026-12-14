@@ -15,7 +15,6 @@
       "targets": {
         "branch": ["test","development"]
       }
-     }
     }
   ]
 }
