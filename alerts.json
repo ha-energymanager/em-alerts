@@ -9,8 +9,8 @@
       "message": "This is a development or test build. Do not use on your production system. Expect issues. Report errors directly via Discord private message.",
       "action_label": "Energy Manager Discord - Private Message",
       "action_url": "https://discord.gg/yeVxvmADKn",
-      "published_at": "2026-12-10T10:00:00+10:00",
-      "updated_at": "2026-12-10T10:00:00+10:00",
+      "published_at": "2026-12-14T09:45:00+10:00",
+      "updated_at": "2026-12-14T09:45:00+10:00",
       "expires_at": "2027-01-04T23:59:59+10:00",
       "targets": {
         "branch": ["test","development"]
