@@ -13,7 +13,7 @@
       "updated_at": "2026-12-14T09:45:00+10:00",
       "expires_at": "2027-01-31T23:59:59+10:00",
       "targets": {
-        "prerelease_version": "2.2.0a1"
+        "prerelease_version": "==2.2.0a1"
       }
     }
   ]
