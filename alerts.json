@@ -5,15 +5,15 @@
       "id": "em-test-alert-001",
       "active": true,
       "severity": "info",
-      "title": "Development or Test Build",
-      "message": "This is a development or test build. Do not use on your production system. Expect issues. Report errors directly via Discord private message.",
+      "title": "Alpha Version",
+      "message": "This is alpha build. Do not use on your production system. Expect issues. Report errors directly via Discord private message.",
       "action_label": "Energy Manager Discord - Private Message",
       "action_url": "https://discord.gg/yeVxvmADKn",
       "published_at": "2026-12-14T09:45:00+10:00",
       "updated_at": "2026-12-14T09:45:00+10:00",
-      "expires_at": "2027-01-04T23:59:59+10:00",
+      "expires_at": "2027-01-31T23:59:59+10:00",
       "targets": {
-        "branch": ["test","development"]
+        "prerelease_version": "2.2.0a1"
       }
     }
   ]
