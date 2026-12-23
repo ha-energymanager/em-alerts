@@ -6,7 +6,7 @@
       "active": true,
       "severity": "info",
       "title": "Alpha Version",
-      "message": "This is alpha build. Do not use on your production system. Expect issues. Report errors directly via Discord private message.",
+      "message": "This is an alpha build. Do not use on your production system and expect issues. Report errors directly via Discord private message.",
       "action_label": "Energy Manager Discord - Private Message",
       "action_url": "https://discord.gg/yeVxvmADKn",
       "published_at": "2026-12-14T09:45:00+10:00",
