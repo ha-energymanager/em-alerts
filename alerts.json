@@ -15,6 +15,21 @@
       "targets": {
         "prerelease_version": "==2.2.0a1"
       }
+    },
+    {
+      "id": "em-test-alert-002",
+      "active": true,
+      "severity": "info",
+      "title": "Alpha test build",
+      "message": "You are running the 2.2.0 Alpha 2. Please don't use on your production HA instance. PM Craig in Discord with any questions or problems found.",
+      "action_label": "Energy Manager Discord - Private Message",
+      "action_url": "https://discord.gg/yeVxvmADKn",
+      "published_at": "2026-12-14T09:45:00+10:00",
+      "updated_at": "2026-12-14T09:45:00+10:00",
+      "expires_at": null,
+      "targets": {
+        "prerelease_version": "==2.2.0a2"
+      }
     }
   ]
 }
