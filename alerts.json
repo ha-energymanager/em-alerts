@@ -4,9 +4,9 @@
     {
       "id": "em-test-alert-001",
       "active": true,
-      "severity": "info",
-      "title": "Alpha Version",
-      "message": "This is an alpha build. Do not use on your production system and expect issues. Report errors directly via Discord private message.",
+      "severity": "warning",
+      "title": "Please update to 2.2.0a2",
+      "message": "A new alpha version has been released. Please perform a force reinstall from either of the development or test branches. PM Craig in Discord with any questions or problems found.",
       "action_label": "Energy Manager Discord - Private Message",
       "action_url": "https://discord.gg/yeVxvmADKn",
       "published_at": "2026-12-14T09:45:00+10:00",
