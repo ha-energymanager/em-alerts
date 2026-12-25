@@ -18,7 +18,7 @@
     },
     {
       "id": "em-test-alert-002",
-      "active": true,
+      "active": false,
       "severity": "info",
       "title": "Alpha test build",
       "message": "You are running 2.2.0 Alpha 3. Please don't use on your production HA instance. Private message Craig in Discord with any questions or problems found.",
