@@ -21,11 +21,11 @@
       "active": true,
       "severity": "info",
       "title": "Alpha test build",
-      "message": "You are running 2.2.0 Alpha 5. Please don't use on your production HA instance. Private message Craig in Discord with any questions or problems found. You can acknowledge and dismiss this message.",
+      "message": "You are running 2.2.0 Alpha 5. Please don't use on your production HA instance. Private message Craig in Discord with any questions or problems found. You can acknowledge and dismiss this message. NOTE: Please enter your postcode and site phases in the appropriate fields on the PV dashboard configuration page.",
       "action_label": "Energy Manager Discord - Private Message",
       "action_url": "https://discord.gg/yeVxvmADKn",
       "published_at": "2026-12-28T14:55:00+10:00",
-      "updated_at": "2027-01-02T12:55:00+10:00",
+      "updated_at": "2027-01-02T14:10:00+10:00",
       "expires_at": null,
       "acknowledgeable": true,
       "targets": {
